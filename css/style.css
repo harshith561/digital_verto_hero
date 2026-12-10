@@ -1136,6 +1136,250 @@ html {
 }
 
 /* ==========================================================================
+   Page-Wide & Section-Specific Animated Background System
+   - Inspired by About Us editorial vector motion & Work geometric depth
+   - Uses transform/opacity/stroke-dashoffset for smooth GPU compositing
+   ========================================================================== */
+
+/* ---- Subtle Light Surface Textures (radially/vertically masked for seamless flow) ---- */
+.dv-home-bg-dots-soft {
+  background-image: radial-gradient(rgba(0, 177, 175, 0.28) 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.96) 12%, rgba(0, 0, 0, 0.96) 88%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.96) 12%, rgba(0, 0, 0, 0.96) 88%, transparent 100%);
+}
+
+.dv-home-bg-dots-hero {
+  background-image: radial-gradient(rgba(0, 177, 175, 0.28) 1.5px, transparent 1.5px);
+  background-size: 26px 26px;
+  -webkit-mask-image: radial-gradient(ellipse 94% 76% at 50% 24%, rgba(0, 0, 0, 0.95) 18%, transparent 86%);
+  mask-image: radial-gradient(ellipse 94% 76% at 50% 24%, rgba(0, 0, 0, 0.95) 18%, transparent 86%);
+}
+
+.dv-home-bg-grid-soft {
+  background-image:
+    linear-gradient(to right, rgba(0, 177, 175, 0.095) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 177, 175, 0.095) 1px, transparent 1px),
+    linear-gradient(150deg, #ffffff 0%, #eefafa 55%, #ffffff 100%);
+  background-size: 54px 54px, 54px 54px, 100% 100%;
+}
+
+.dv-home-bg-grid-masked {
+  background-image:
+    linear-gradient(to right, rgba(0, 177, 175, 0.105) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 177, 175, 0.105) 1px, transparent 1px),
+    linear-gradient(160deg, rgba(255, 255, 255, 0) 0%, rgba(234, 248, 248, 0.72) 50%, rgba(255, 255, 255, 0) 100%);
+  background-size: 54px 54px, 54px 54px, 100% 100%;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.98) 10%, rgba(0, 0, 0, 0.98) 90%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.98) 10%, rgba(0, 0, 0, 0.98) 90%, transparent 100%);
+}
+
+.dv-home-bg-tint-aqua {
+  background: linear-gradient(160deg, #ffffff 0%, #ebf9f9 50%, #ffffff 100%);
+}
+
+/* Dark-surface subtle drifting architectural grid (CTA & Connect banner) */
+.dv-home-bg-dark-grid {
+  background-image:
+    linear-gradient(to right, rgba(61, 224, 221, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(61, 224, 221, 0.12) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 88% 78% at 62% 50%, #000000 18%, transparent 86%);
+  mask-image: radial-gradient(ellipse 88% 78% at 62% 50%, #000000 18%, transparent 86%);
+  animation: dvHomeGridDrift 22s linear infinite;
+  will-change: background-position;
+}
+
+@keyframes dvHomeGridDrift {
+  0% {
+    background-position: 0 0;
+  }
+
+  100% {
+    background-position: 56px 56px;
+  }
+}
+
+/* ---- Soft Drifting Radial Glow Orbs ---- */
+.dv-home-bg-orb {
+  background: radial-gradient(
+    circle at center,
+    rgba(61, 224, 221, 0.28) 0%,
+    rgba(0, 177, 175, 0.14) 46%,
+    rgba(255, 255, 255, 0) 75%
+  );
+  animation: dvHomeBgOrbDrift 16s ease-in-out infinite alternate;
+  will-change: transform, opacity;
+}
+
+.dv-home-bg-orb-alt {
+  background: radial-gradient(
+    circle at center,
+    rgba(0, 177, 175, 0.24) 0%,
+    rgba(61, 224, 221, 0.11) 48%,
+    rgba(255, 255, 255, 0) 76%
+  );
+  animation: dvHomeBgOrbDrift 20s ease-in-out infinite alternate-reverse;
+  will-change: transform, opacity;
+}
+
+@keyframes dvHomeBgOrbDrift {
+  0% {
+    opacity: 0.75;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: translate3d(16px, -18px, 0) scale(1.06);
+  }
+
+  100% {
+    opacity: 0.82;
+    transform: translate3d(-14px, 14px, 0) scale(0.98);
+  }
+}
+
+/* ---- Floating Geometric Frames (Work & Portfolio visual accents) ---- */
+.dv-home-bg-frame {
+  border: 2px solid rgba(0, 177, 175, 0.40);
+  background: linear-gradient(145deg, rgba(61, 224, 221, 0.15) 0%, rgba(0, 177, 175, 0.04) 100%);
+  box-shadow: 0 12px 30px -12px rgba(0, 177, 175, 0.22), inset 0 0 0 1px rgba(255, 255, 255, 0.55);
+  animation: dvHomeFrameFloat 17s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.dv-home-bg-frame-alt {
+  border: 1.75px solid rgba(35, 31, 32, 0.16);
+  background: linear-gradient(155deg, rgba(0, 177, 175, 0.11) 0%, rgba(61, 224, 221, 0.03) 100%);
+  animation: dvHomeFloatSlow 21s ease-in-out infinite alternate-reverse;
+  will-change: transform;
+}
+
+@keyframes dvHomeFrameFloat {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(-3deg);
+  }
+
+  50% {
+    transform: translate3d(-10px, -16px, 0) rotate(2deg);
+  }
+
+  100% {
+    transform: translate3d(8px, 10px, 0) rotate(-2deg);
+  }
+}
+
+/* ---- Scroll Parallax Wrapper & Continuous Vector Animations ---- */
+.dv-home-parallax-layer {
+  will-change: transform;
+  transition: transform 0.14s ease-out;
+}
+
+.dv-home-bg-spin {
+  animation: dvHomeSpinSlow 30s linear infinite;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.dv-home-bg-spin-reverse {
+  animation: dvHomeSpinReverse 38s linear infinite;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+@keyframes dvHomeSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes dvHomeSpinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.dv-home-bg-float {
+  animation: dvHomeFloat 6s ease-in-out infinite;
+  will-change: transform;
+}
+
+.dv-home-bg-float-slow {
+  animation: dvHomeFloatSlow 9s ease-in-out 1s infinite;
+  will-change: transform;
+}
+
+@keyframes dvHomeFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -11px, 0);
+  }
+}
+
+@keyframes dvHomeFloatSlow {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+
+  50% {
+    transform: translate3d(8px, -14px, 0) rotate(3deg);
+  }
+}
+
+.dv-home-bg-pulse {
+  animation: dvHomePulseSoft 3.4s ease-in-out infinite;
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+
+@keyframes dvHomePulseSoft {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.95;
+    transform: scale(1.18);
+  }
+}
+
+.dv-home-bg-stroke {
+  stroke-dasharray: 8 11;
+  animation: dvHomeStrokeFlow 24s linear infinite;
+}
+
+.dv-home-bg-stroke-reverse {
+  stroke-dasharray: 6 10;
+  animation: dvHomeStrokeFlow 28s linear infinite reverse;
+}
+
+@keyframes dvHomeStrokeFlow {
+  from {
+    stroke-dashoffset: 0;
+  }
+
+  to {
+    stroke-dashoffset: -190;
+  }
+}
+
+/* ==========================================================================
    Reduced-Motion Accessibility
    ========================================================================== */
 
@@ -1211,5 +1455,23 @@ html {
     transform: none !important;
     scale: 1 !important;
     opacity: 1 !important;
+  }
+
+  .dv-home-bg-dark-grid,
+  .dv-home-bg-orb,
+  .dv-home-bg-orb-alt,
+  .dv-home-bg-frame,
+  .dv-home-bg-frame-alt,
+  .dv-home-parallax-layer,
+  .dv-home-bg-spin,
+  .dv-home-bg-spin-reverse,
+  .dv-home-bg-float,
+  .dv-home-bg-float-slow,
+  .dv-home-bg-pulse,
+  .dv-home-bg-stroke,
+  .dv-home-bg-stroke-reverse {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
   }
 }

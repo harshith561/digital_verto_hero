@@ -47,6 +47,59 @@
   <section class="dv-home-hero-section relative bg-dv-white text-dv-aubergine overflow-x-clip" id="dvHomeHero"
     aria-labelledby="dvHomeHeroTitle">
 
+    <!-- Home-Specific Animated Background Layer (Tech Grid, Orbital Arcs & Floating Digital Geometry) -->
+    <div class="pointer-events-none absolute inset-0 z-[1] overflow-hidden select-none" aria-hidden="true">
+      <div class="dv-home-bg-dots-hero absolute inset-0"></div>
+      <div class="dv-home-bg-orb absolute -top-28 -left-24 w-[360px] h-[360px] md:w-[480px] md:h-[480px] rounded-full"></div>
+      <div class="dv-home-bg-orb-alt absolute top-[14%] -right-24 w-[320px] h-[320px] md:w-[440px] md:h-[440px] rounded-full"></div>
+
+      <!-- Top-Left Digital Orbital & Wireframe Node Cluster -->
+      <svg data-dv-parallax="-18"
+        class="dv-home-parallax-layer hidden sm:block absolute -top-12 -left-12 w-[300px] h-[300px] md:w-[380px] md:h-[380px] opacity-85"
+        viewBox="0 0 380 380" fill="none">
+        <circle cx="190" cy="190" r="145" stroke="#00b1af" stroke-width="2.6" stroke-opacity="0.48"
+          stroke-dasharray="8 12" class="dv-home-bg-spin" />
+        <circle cx="190" cy="190" r="96" stroke="#008b89" stroke-width="2.2" stroke-opacity="0.42"
+          stroke-dasharray="4 10" class="dv-home-bg-spin-reverse" />
+        <g class="dv-home-bg-float">
+          <rect x="242" y="88" width="44" height="44" rx="12" stroke="#00b1af" stroke-width="2.4"
+            stroke-opacity="0.54" transform="rotate(12 264 110)" />
+          <circle cx="104" cy="248" r="5.5" fill="#00b1af" fill-opacity="0.80" class="dv-home-bg-pulse" />
+        </g>
+      </svg>
+
+      <!-- Top-Right Creative-Tech Trajectory Curve & Signal Node -->
+      <svg data-dv-parallax="-14"
+        class="dv-home-parallax-layer hidden md:block absolute top-6 right-0 w-[440px] h-[240px] opacity-85"
+        viewBox="0 0 440 240" fill="none">
+        <path class="dv-home-bg-stroke" d="M20 190 C 130 65, 275 170, 415 36" stroke="#00b1af" stroke-width="2.4"
+          stroke-opacity="0.55" />
+        <path class="dv-home-bg-stroke-reverse" d="M85 215 C 185 115, 305 185, 425 84" stroke="#008b89"
+          stroke-width="2" stroke-opacity="0.42" />
+        <g class="dv-home-bg-float-slow">
+          <circle cx="335" cy="96" r="18" stroke="#00b1af" stroke-width="2.2" stroke-opacity="0.55" />
+          <circle cx="415" cy="36" r="5.5" fill="#00b1af" fill-opacity="0.85" class="dv-home-bg-pulse" />
+        </g>
+      </svg>
+
+      <!-- Mid-Left Floating Wireframe & Crosshair (balances the right-aligned Glass Card) -->
+      <svg data-dv-parallax="16"
+        class="dv-home-parallax-layer hidden lg:block absolute top-[34%] left-[4%] w-[210px] h-[210px] opacity-85"
+        viewBox="0 0 210 210" fill="none">
+        <g class="dv-home-bg-float-slow">
+          <rect x="28" y="42" width="84" height="84" rx="20" stroke="#00b1af" stroke-width="2.4" stroke-opacity="0.52"
+            transform="rotate(-10 70 84)" />
+          <circle cx="136" cy="142" r="28" stroke="#008b89" stroke-width="2.2" stroke-opacity="0.46" />
+          <path d="M136 102 V114 M136 170 V182 M96 142 H108 M164 142 H176" stroke="#00b1af" stroke-width="2.2"
+            stroke-opacity="0.6" stroke-linecap="round" />
+        </g>
+      </svg>
+
+      <!-- Collage Band Ambient Backdrop Frames -->
+      <div class="dv-home-bg-frame hidden lg:block absolute bottom-[22%] left-[2%] w-24 h-32 rounded-2xl opacity-95"></div>
+      <div class="dv-home-bg-frame-alt hidden lg:block absolute bottom-[14%] right-[2.5%] w-28 h-24 rounded-2xl opacity-95"></div>
+    </div>
+
     <!-- Band 1: Opening Hero Composition (Wordmark + Mountain behind + Glass Copy Card) -->
     <div
       class="relative z-[2] flex flex-col justify-between min-h-[100svh] px-4 pt-8 pb-8 md:px-8 lg:px-10 md:pt-10 md:pb-24">
@@ -216,7 +269,48 @@
        ========================================================================= -->
   <section id="dvHomeStatement" class="relative bg-dv-white text-dv-aubergine scroll-mt-4 overflow-x-clip"
     aria-labelledby="dvHomeStatementTitle">
-    <div class="mx-auto w-full max-w-[1400px] px-4 pt-6 pb-16 md:px-8 lg:px-10 md:pt-10 md:pb-28">
+
+    <!-- Statement Section Animated Background (Architectural Grid & Strategy Orbitals) -->
+    <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden select-none" aria-hidden="true">
+      <div class="dv-home-bg-grid-masked absolute inset-0 opacity-95"></div>
+      <div class="dv-home-bg-orb-alt absolute -top-20 right-[6%] w-[340px] h-[340px] md:w-[440px] md:h-[440px] rounded-full"></div>
+
+      <!-- Top-Right Scroll-Parallax Concentric Strategy Rings & Curve -->
+      <svg data-dv-parallax="-20"
+        class="dv-home-parallax-layer absolute -top-16 -right-20 w-[340px] h-[340px] md:w-[460px] md:h-[460px] opacity-85"
+        viewBox="0 0 460 460" fill="none">
+        <circle cx="230" cy="230" r="185" stroke="#00b1af" stroke-width="3" stroke-opacity="0.48"
+          stroke-dasharray="10 14" class="dv-home-bg-spin" />
+        <circle cx="230" cy="230" r="132" stroke="#008b89" stroke-width="2.6" stroke-opacity="0.44"
+          stroke-dasharray="4 10" class="dv-home-bg-spin-reverse" />
+        <path class="dv-home-bg-stroke" d="M60 315 C 145 205, 295 365, 410 180" stroke="#00b1af" stroke-width="2.6"
+          stroke-opacity="0.52" />
+      </svg>
+
+      <!-- Bottom-Left Floating Rounded Frame & Circle -->
+      <svg data-dv-parallax="16"
+        class="dv-home-parallax-layer absolute -bottom-14 -left-14 w-[280px] h-[280px] md:w-[340px] md:h-[340px] opacity-85"
+        viewBox="0 0 340 340" fill="none">
+        <g class="dv-home-bg-float-slow">
+          <rect x="64" y="88" width="114" height="114" rx="24" stroke="#00b1af" stroke-width="3" stroke-opacity="0.50"
+            transform="rotate(14 121 145)" />
+          <circle cx="212" cy="214" r="42" stroke="#008b89" stroke-width="2.8" stroke-opacity="0.46" />
+        </g>
+      </svg>
+
+      <!-- Subtle Pulsing Milestone Nodes on Right Gutter -->
+      <svg data-dv-parallax="12"
+        class="dv-home-parallax-layer hidden lg:block absolute bottom-12 right-[6%] w-[180px] h-[120px] opacity-85"
+        viewBox="0 0 180 120" fill="none">
+        <path class="dv-home-bg-stroke" d="M20 92 Q 85 28 158 52" stroke="#00b1af" stroke-width="2.4"
+          stroke-opacity="0.52" />
+        <circle cx="20" cy="92" r="5" fill="#00b1af" fill-opacity="0.80" class="dv-home-bg-pulse" />
+        <circle cx="92" cy="50" r="4.5" fill="#008b89" fill-opacity="0.70" />
+        <circle cx="158" cy="52" r="6" fill="#00b1af" fill-opacity="0.85" class="dv-home-bg-pulse" />
+      </svg>
+    </div>
+
+    <div class="relative z-10 mx-auto w-full max-w-[1400px] px-4 pt-6 pb-16 md:px-8 lg:px-10 md:pt-10 md:pb-28">
       <div class="grid gap-10 lg:grid-cols-12 lg:gap-14 items-start">
 
         <!-- LEFT: your image / illustration (replace images/verto-principle.png) -->
@@ -320,11 +414,44 @@
     class="dv-home-work-section relative bg-dv-white text-dv-aubergine scroll-mt-4 overflow-x-clip"
     aria-labelledby="dvHomeWorkTitle">
 
-    <!-- Soft teal glow behind the header, echoing the circles on the stat cards -->
-    <span class="pointer-events-none absolute -right-24 top-0 w-[420px] h-[420px] rounded-full bg-dv-iris/10 blur-3xl"
-      aria-hidden="true"></span>
+    <!-- Work Section Animated Background (Floating Creative Frames, Dots & Aperture Vectors) -->
+    <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden select-none" aria-hidden="true">
+      <div class="dv-home-bg-dots-soft absolute inset-0 opacity-95"></div>
+      <div class="dv-home-bg-orb absolute -top-10 -right-24 w-[400px] h-[400px] md:w-[460px] md:h-[460px] rounded-full"></div>
+      <div class="dv-home-bg-orb-alt absolute top-[46%] -left-28 w-[360px] h-[360px] md:w-[420px] md:h-[420px] rounded-full"></div>
 
-    <div class="relative mx-auto w-full max-w-[1400px] px-4 pt-6 pb-16 md:px-8 lg:px-10 md:pt-10 md:pb-28">
+      <!-- Header Right Floating Viewfinder Frame & Registration Marks -->
+      <div class="dv-home-bg-frame hidden md:block absolute top-14 right-[7%] w-32 h-40 rounded-2xl opacity-100"></div>
+      <svg data-dv-parallax="-18"
+        class="dv-home-parallax-layer hidden lg:block absolute top-10 right-[4%] w-[240px] h-[220px] opacity-85"
+        viewBox="0 0 240 220" fill="none">
+        <path d="M24 52 V24 H52 M188 24 H216 V52 M24 168 V196 H52 M188 196 H216 V168" stroke="#00b1af"
+          stroke-width="2.6" stroke-opacity="0.60" stroke-linecap="round" />
+        <circle cx="190" cy="48" r="6" fill="#00b1af" fill-opacity="0.85" class="dv-home-bg-pulse" />
+      </svg>
+
+      <!-- Mid-Section Staggered Grid Floating Frames & Flowing Creative Curve -->
+      <div class="dv-home-bg-frame-alt hidden lg:block absolute top-[42%] left-[2.5%] w-28 h-36 rounded-2xl opacity-95"></div>
+      <div class="dv-home-bg-frame hidden lg:block absolute top-[38%] right-[3%] w-24 h-28 rounded-2xl opacity-95"></div>
+      <svg data-dv-parallax="14"
+        class="dv-home-parallax-layer hidden md:block absolute top-[48%] left-0 w-[420px] h-[180px] opacity-85"
+        viewBox="0 0 420 180" fill="none">
+        <path class="dv-home-bg-stroke" d="M-20 135 C 95 25, 225 155, 395 45" stroke="#00b1af" stroke-width="2.5"
+          stroke-opacity="0.52" />
+        <circle cx="395" cy="45" r="5.5" fill="#00b1af" fill-opacity="0.85" class="dv-home-bg-pulse" />
+      </svg>
+
+      <!-- Bottom-Left Concentric Aperture Ring balancing the Bottom CTA -->
+      <svg data-dv-parallax="18"
+        class="dv-home-parallax-layer absolute -bottom-16 -left-16 w-[280px] h-[280px] md:w-[340px] md:h-[340px] opacity-85"
+        viewBox="0 0 340 340" fill="none">
+        <circle cx="170" cy="170" r="130" stroke="#00b1af" stroke-width="3" stroke-opacity="0.48"
+          stroke-dasharray="8 12" class="dv-home-bg-spin-reverse" />
+        <circle cx="170" cy="170" r="88" stroke="#008b89" stroke-width="2.4" stroke-opacity="0.44" />
+      </svg>
+    </div>
+
+    <div class="relative z-10 mx-auto w-full max-w-[1400px] px-4 pt-6 pb-16 md:px-8 lg:px-10 md:pt-10 md:pb-28">
 
       <!-- Header: label, giant title, then one full-width sentence. Replace your current header <div> with this. -->
       <div class="relative pb-8 md:pb-12 border-b border-dv-aubergine/10" data-dv-reveal>
@@ -533,11 +660,66 @@
     class="dv-home-services-section relative bg-dv-white text-dv-aubergine scroll-mt-4 overflow-x-clip"
     aria-labelledby="dvHomeServicesTitle">
 
-    <!-- Soft teal glow behind the header -->
-    <span class="pointer-events-none absolute -left-24 top-10 w-[420px] h-[420px] rounded-full bg-dv-iris/10 blur-3xl"
-      aria-hidden="true"></span>
+    <!-- Services Section Animated Background (Connected Digital Capabilities, Signal Paths & Nodes) -->
+    <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden select-none" aria-hidden="true">
+      <div class="dv-home-bg-grid-masked absolute inset-0 opacity-95"></div>
+      <div class="dv-home-bg-orb absolute top-10 -left-24 w-[380px] h-[380px] md:w-[440px] md:h-[440px] rounded-full"></div>
+      <div class="dv-home-bg-orb-alt absolute top-[40%] -right-28 w-[400px] h-[400px] md:w-[460px] md:h-[460px] rounded-full"></div>
+      <div class="dv-home-bg-orb absolute bottom-24 -left-24 w-[360px] h-[360px] md:w-[420px] md:h-[420px] rounded-full"></div>
 
-    <div class="relative mx-auto w-full max-w-[1400px] px-4 pt-6 pb-16 md:px-8 lg:px-10 md:pt-10 md:pb-28">
+      <!-- Top-Right Analytics Bars & Target Ring Motif -->
+      <svg data-dv-parallax="-18"
+        class="dv-home-parallax-layer hidden md:block absolute top-12 right-[3%] w-[260px] h-[220px] opacity-85"
+        viewBox="0 0 260 220" fill="none">
+        <circle cx="165" cy="95" r="72" stroke="#00b1af" stroke-width="2.6" stroke-opacity="0.46"
+          stroke-dasharray="7 10" class="dv-home-bg-spin" />
+        <g class="dv-home-bg-float">
+          <rect x="44" y="128" width="12" height="36" rx="4" stroke="#00b1af" stroke-width="2.4" stroke-opacity="0.52" />
+          <rect x="66" y="108" width="12" height="56" rx="4" stroke="#00b1af" stroke-width="2.4" stroke-opacity="0.56" />
+          <rect x="88" y="88" width="12" height="76" rx="4" stroke="#008b89" stroke-width="2.4" stroke-opacity="0.60" />
+          <circle cx="165" cy="95" r="6" fill="#00b1af" fill-opacity="0.85" class="dv-home-bg-pulse" />
+        </g>
+      </svg>
+
+      <!-- Mid-Left Connected Capability Circuit & Nodes -->
+      <svg data-dv-parallax="16"
+        class="dv-home-parallax-layer hidden lg:block absolute top-[32%] left-0 w-[300px] h-[360px] opacity-85"
+        viewBox="0 0 300 360" fill="none">
+        <path class="dv-home-bg-stroke" d="M24 30 C 120 95, 36 205, 168 310" stroke="#00b1af" stroke-width="2.5"
+          stroke-opacity="0.52" />
+        <g class="dv-home-bg-float-slow">
+          <rect x="52" y="138" width="44" height="44" rx="12" stroke="#00b1af" stroke-width="2.4"
+            stroke-opacity="0.54" transform="rotate(45 74 160)" />
+          <circle cx="24" cy="30" r="5" fill="#00b1af" fill-opacity="0.85" class="dv-home-bg-pulse" />
+          <circle cx="168" cy="310" r="5.5" fill="#008b89" fill-opacity="0.80" />
+        </g>
+      </svg>
+
+      <!-- Mid-Right Signal Waves & Orbitals -->
+      <svg data-dv-parallax="-16"
+        class="dv-home-parallax-layer hidden lg:block absolute top-[58%] -right-12 w-[320px] h-[320px] opacity-85"
+        viewBox="0 0 320 320" fill="none">
+        <circle cx="160" cy="160" r="126" stroke="#00b1af" stroke-width="2.8" stroke-opacity="0.46"
+          stroke-dasharray="9 12" class="dv-home-bg-spin-reverse" />
+        <circle cx="160" cy="160" r="82" stroke="#008b89" stroke-width="2.4" stroke-opacity="0.42"
+          stroke-dasharray="4 9" class="dv-home-bg-spin" />
+        <path class="dv-home-bg-stroke-reverse" d="M35 215 Q 155 110 285 165" stroke="#00b1af" stroke-width="2.4"
+          stroke-opacity="0.50" />
+      </svg>
+
+      <!-- Lower-Left Floating Geometric Motif near 4-Pillar Trust Strip -->
+      <svg data-dv-parallax="14"
+        class="dv-home-parallax-layer hidden md:block absolute bottom-[12%] -left-10 w-[260px] h-[260px] opacity-85"
+        viewBox="0 0 260 260" fill="none">
+        <g class="dv-home-bg-float">
+          <rect x="48" y="64" width="96" height="96" rx="22" stroke="#00b1af" stroke-width="2.6" stroke-opacity="0.48"
+            transform="rotate(-12 96 112)" />
+          <circle cx="176" cy="168" r="34" stroke="#008b89" stroke-width="2.4" stroke-opacity="0.44" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="relative z-10 mx-auto w-full max-w-[1400px] px-4 pt-6 pb-16 md:px-8 lg:px-10 md:pt-10 md:pb-28">
 
       <!-- Split Header + Quick-Select Discipline Strip -->
       <div class="relative pb-8 md:pb-12 border-b border-dv-aubergine/10">
@@ -1333,9 +1515,17 @@
       <!-- Bottom Callout Banner -->
       <div id="dvHomeServicesCta" data-dv-reveal="scale"
         class="relative overflow-hidden scroll-mt-8 mt-10 md:mt-12 rounded-2xl bg-dv-aubergine border border-dv-aubergine p-6 sm:p-8 md:p-10 shadow-[0_24px_54px_rgba(35,31,32,0.22)] flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-        <span class="pointer-events-none absolute -right-16 -top-16 w-56 h-56 rounded-full bg-dv-iris/20 blur-2xl"
+        <span class="dv-home-bg-dark-grid pointer-events-none absolute inset-0 opacity-90" aria-hidden="true"></span>
+        <span class="pointer-events-none absolute -right-16 -top-16 w-56 h-56 rounded-full bg-dv-iris/25 blur-2xl"
           aria-hidden="true"></span>
-        <div class="relative">
+        <svg class="pointer-events-none hidden sm:block absolute -right-12 -bottom-16 w-64 h-64 opacity-60"
+          viewBox="0 0 260 260" fill="none" aria-hidden="true">
+          <circle cx="130" cy="130" r="102" stroke="#3de0dd" stroke-width="2.4" stroke-opacity="0.55"
+            stroke-dasharray="7 10" class="dv-home-bg-spin" />
+          <circle cx="130" cy="130" r="68" stroke="#00b1af" stroke-width="2.2" stroke-opacity="0.50"
+            stroke-dasharray="4 9" class="dv-home-bg-spin-reverse" />
+        </svg>
+        <div class="relative z-10">
           <p class="m-0 flex items-center gap-2.5 text-[10px] font-bold uppercase tracking-[0.14em] text-dv-iris">
             <span class="block w-6 h-0.5 rounded-full bg-dv-iris" aria-hidden="true"></span>
             Partner with DigitalVerto
@@ -1369,12 +1559,29 @@
   <section id="dvHomeShowreel" class="dv-home-showreel-section relative text-dv-aubergine scroll-mt-4 overflow-x-clip"
     aria-labelledby="dvHomeShowreelTitle">
 
-    <!-- Subtle decorative grid & soft radial ambient light -->
+    <!-- Subtle decorative grid, soft radial ambient light & cinema aperture vectors -->
     <span class="dv-home-showreel-grid pointer-events-none absolute inset-0" aria-hidden="true"></span>
     <span class="dv-home-showreel-orb pointer-events-none absolute -top-28 -right-24 w-[480px] h-[480px] rounded-full"
       aria-hidden="true"></span>
+    <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden select-none" aria-hidden="true">
+      <svg data-dv-parallax="-14"
+        class="dv-home-parallax-layer hidden md:block absolute -bottom-24 -left-20 w-[360px] h-[360px] opacity-60"
+        viewBox="0 0 360 360" fill="none">
+        <circle cx="180" cy="180" r="142" stroke="#231f20" stroke-width="2.4" stroke-opacity="0.45"
+          stroke-dasharray="9 12" class="dv-home-bg-spin" />
+        <circle cx="180" cy="180" r="98" stroke="#ffffff" stroke-width="2.2" stroke-opacity="0.65"
+          stroke-dasharray="4 10" class="dv-home-bg-spin-reverse" />
+      </svg>
+      <svg data-dv-parallax="14"
+        class="dv-home-parallax-layer hidden lg:block absolute top-10 left-[44%] w-[240px] h-[140px] opacity-60"
+        viewBox="0 0 240 140" fill="none">
+        <path class="dv-home-bg-stroke" d="M12 108 C 72 28, 152 118, 224 32" stroke="#231f20" stroke-width="2.2"
+          stroke-opacity="0.48" />
+        <circle cx="224" cy="32" r="5" fill="#ffffff" fill-opacity="0.90" class="dv-home-bg-pulse" />
+      </svg>
+    </div>
 
-    <div class="relative mx-auto w-full max-w-[1400px] px-4 py-16 md:px-8 lg:px-10 md:py-24">
+    <div class="relative z-10 mx-auto w-full max-w-[1400px] px-4 py-16 md:px-8 lg:px-10 md:py-24">
 
       <!-- Top Split Header -->
       <div class="dv-home-showreel-head grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end">
@@ -1486,11 +1693,38 @@
     class="dv-home-clients-section relative bg-dv-white text-dv-aubergine border-t border-dv-aubergine/10 scroll-mt-4 overflow-x-clip"
     aria-labelledby="dvHomeClientsTitle">
 
-    <!-- Soft teal ambient glow -->
-    <span class="pointer-events-none absolute -left-24 bottom-8 w-[380px] h-[380px] rounded-full bg-dv-iris/10 blur-3xl"
-      aria-hidden="true"></span>
+    <!-- Clients Section Animated Background (Partner Network Constellation & Orbitals) -->
+    <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden select-none" aria-hidden="true">
+      <div class="dv-home-bg-dots-soft absolute inset-0 opacity-95"></div>
+      <div class="dv-home-bg-orb absolute -left-24 bottom-8 w-[360px] h-[360px] md:w-[420px] md:h-[420px] rounded-full"></div>
+      <div class="dv-home-bg-orb-alt absolute -top-16 right-[10%] w-[300px] h-[300px] rounded-full"></div>
 
-    <div class="relative mx-auto w-full max-w-[1400px] px-4 py-16 md:px-8 lg:px-10 md:py-24">
+      <!-- Top-Right Brand Network Constellation -->
+      <svg data-dv-parallax="-16"
+        class="dv-home-parallax-layer hidden md:block absolute -top-12 -right-14 w-[340px] h-[340px] opacity-85"
+        viewBox="0 0 340 340" fill="none">
+        <circle cx="170" cy="170" r="132" stroke="#00b1af" stroke-width="2.6" stroke-opacity="0.48"
+          stroke-dasharray="8 11" class="dv-home-bg-spin" />
+        <path class="dv-home-bg-stroke" d="M62 218 L156 122 L252 178" stroke="#008b89" stroke-width="2.4"
+          stroke-opacity="0.50" />
+        <circle cx="62" cy="218" r="5.5" fill="#00b1af" fill-opacity="0.85" class="dv-home-bg-pulse" />
+        <circle cx="156" cy="122" r="6" fill="#00b1af" fill-opacity="0.85" />
+        <circle cx="252" cy="178" r="5" fill="#008b89" fill-opacity="0.80" class="dv-home-bg-pulse" />
+      </svg>
+
+      <!-- Bottom-Right Floating Geometric Tile -->
+      <svg data-dv-parallax="14"
+        class="dv-home-parallax-layer hidden lg:block absolute -bottom-10 right-[4%] w-[210px] h-[210px] opacity-85"
+        viewBox="0 0 210 210" fill="none">
+        <g class="dv-home-bg-float-slow">
+          <rect x="46" y="46" width="84" height="84" rx="20" stroke="#00b1af" stroke-width="2.6" stroke-opacity="0.48"
+            transform="rotate(14 88 88)" />
+          <circle cx="148" cy="148" r="24" stroke="#008b89" stroke-width="2.2" stroke-opacity="0.44" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="relative z-10 mx-auto w-full max-w-[1400px] px-4 py-16 md:px-8 lg:px-10 md:py-24">
 
       <!-- Top Split: Title + Trust Badges on Left, Custom Copy on Right -->
       <div class="dv-home-clients-head grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-start">
@@ -1597,14 +1831,43 @@
        SECTION 7: CLIENT GOOGLE REVIEWS (white canvas, dynamic Google-style cards)
        ========================================================================= -->
   <section id="dvHomeReviews"
-    class="dv-home-reviews-section relative bg-dv-white text-dv-aubergine scroll-mt-4 overflow-x-clip"
+    class="dv-home-reviews-section relative dv-home-bg-tint-aqua text-dv-aubergine scroll-mt-4 overflow-x-clip"
     aria-labelledby="dvHomeReviewsTitle">
 
-    <!-- Soft teal glow behind the cards -->
-    <span class="pointer-events-none absolute -right-24 top-12 w-[400px] h-[400px] rounded-full bg-dv-iris/10 blur-3xl"
-      aria-hidden="true"></span>
+    <!-- Reviews Section Animated Background (Testimonial Arcs, Quote Geometry & Sparkle Nodes) -->
+    <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden select-none" aria-hidden="true">
+      <div class="dv-home-bg-dots-soft absolute inset-0 opacity-90"></div>
+      <div class="dv-home-bg-orb absolute -right-24 top-12 w-[380px] h-[380px] md:w-[440px] md:h-[440px] rounded-full"></div>
+      <div class="dv-home-bg-orb-alt absolute -bottom-16 -left-20 w-[340px] h-[340px] rounded-full"></div>
 
-    <div class="relative mx-auto w-full max-w-[1400px] px-4 py-16 md:px-8 lg:px-10 md:py-24">
+      <!-- Top-Left Abstract Quote Geometry & Orbital -->
+      <svg data-dv-parallax="-14"
+        class="dv-home-parallax-layer hidden md:block absolute top-8 -left-6 w-[240px] h-[220px] opacity-85"
+        viewBox="0 0 240 220" fill="none">
+        <circle cx="110" cy="110" r="82" stroke="#00b1af" stroke-width="2.4" stroke-opacity="0.44"
+          stroke-dasharray="7 10" class="dv-home-bg-spin-reverse" />
+        <g class="dv-home-bg-float">
+          <path
+            d="M72 114c0-18 11-32 28-37l4 9c-10 4-16 12-17 21h13v30H72v-23Zm44 0c0-18 11-32 28-37l4 9c-10 4-16 12-17 21h13v30h-28v-23Z"
+            stroke="#00b1af" stroke-width="2.4" stroke-opacity="0.48" />
+        </g>
+      </svg>
+
+      <!-- Bottom-Right Voice Wave Arc & Sparkle Nodes -->
+      <svg data-dv-parallax="14"
+        class="dv-home-parallax-layer hidden md:block absolute bottom-6 right-[3%] w-[260px] h-[160px] opacity-85"
+        viewBox="0 0 260 160" fill="none">
+        <path class="dv-home-bg-stroke" d="M18 124 Q 115 36 238 92" stroke="#00b1af" stroke-width="2.4"
+          stroke-opacity="0.52" />
+        <g class="dv-home-bg-float-slow">
+          <path d="M196 34 L200 46 L212 50 L200 54 L196 66 L192 54 L180 50 L192 46 Z" stroke="#00b1af"
+            stroke-width="2.2" stroke-opacity="0.60" />
+          <circle cx="88" cy="76" r="5" fill="#00b1af" fill-opacity="0.80" class="dv-home-bg-pulse" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="relative z-10 mx-auto w-full max-w-[1400px] px-4 py-16 md:px-8 lg:px-10 md:py-24">
 
       <!-- Header: Title on left, Google Rating + Read More link in middle, Arrows on right -->
       <div
@@ -1692,10 +1955,37 @@
   <section id="dvHomeFaq"
     class="dv-home-faq-section relative bg-dv-white text-dv-aubergine border-t border-dv-aubergine/10 scroll-mt-4 overflow-x-clip"
     aria-labelledby="dvHomeFaqTitle">
-    <div class="mx-auto w-full max-w-[1400px] px-4 py-16 md:px-8 lg:px-10 md:py-24">
+
+    <!-- FAQ Section Animated Background (About-Us Inspired Orbitals & Geometric Accents) -->
+    <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden select-none" aria-hidden="true">
+      <div class="dv-home-bg-dots-soft absolute inset-0 opacity-95"></div>
+      <div class="dv-home-bg-orb-alt absolute -top-20 right-[8%] w-[340px] h-[340px] rounded-full"></div>
+
+      <!-- Top-Right Concentric Orbital Rings -->
+      <svg data-dv-parallax="-18"
+        class="dv-home-parallax-layer absolute -top-12 -right-20 w-[340px] h-[340px] md:w-[400px] md:h-[400px] opacity-85"
+        viewBox="0 0 400 400" fill="none">
+        <circle cx="200" cy="200" r="155" stroke="#00b1af" stroke-width="3" stroke-opacity="0.50"
+          stroke-dasharray="8 12" class="dv-home-bg-spin" />
+        <circle cx="200" cy="200" r="95" stroke="#008b89" stroke-width="2.6" stroke-opacity="0.46" />
+      </svg>
+
+      <!-- Bottom-Left Floating Rounded Square & Circle -->
+      <svg data-dv-parallax="16"
+        class="dv-home-parallax-layer absolute -bottom-16 -left-16 w-[280px] h-[280px] md:w-[320px] md:h-[320px] opacity-85"
+        viewBox="0 0 320 320" fill="none">
+        <g class="dv-home-bg-float">
+          <rect x="64" y="84" width="112" height="112" rx="24" stroke="#00b1af" stroke-width="3" stroke-opacity="0.50"
+            transform="rotate(14 120 140)" />
+          <circle cx="215" cy="195" r="32" stroke="#008b89" stroke-width="2.6" stroke-opacity="0.46" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="relative z-10 mx-auto w-full max-w-[1400px] px-4 py-16 md:px-8 lg:px-10 md:py-24">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
 
-        <!-- Left Column: Eyebrow, Heading, Intro -->
+        <!-- Left Column: Eyebrow, Heading, Intro + Sticky Space Decorative Composition -->
         <div class="dv-home-faq-head lg:col-span-4 lg:sticky lg:top-8" data-dv-reveal="left">
           <p class="m-0 flex items-center gap-3 text-[10.5px] font-bold uppercase tracking-[0.14em] text-dv-iris">
             <span class="block w-8 h-1 rounded-full bg-dv-iris" aria-hidden="true"></span>
@@ -1709,6 +1999,24 @@
             class="m-0 mt-5 max-w-[34ch] text-[14.5px] md:text-[15.5px] font-medium leading-[1.68] text-dv-aubergine/70">
             Everything you need to understand about our engagement models, timelines, and deliverables.
           </p>
+
+          <!-- Decorative Architectural Compass Visual filling tall sticky column on Desktop -->
+          <div class="hidden lg:block mt-10 pointer-events-none select-none" aria-hidden="true">
+            <svg class="w-56 h-56 opacity-90" viewBox="0 0 240 240" fill="none">
+              <circle cx="105" cy="120" r="82" stroke="#00b1af" stroke-width="2.4" stroke-opacity="0.50"
+                stroke-dasharray="7 10" class="dv-home-bg-spin" />
+              <circle cx="105" cy="120" r="54" stroke="#008b89" stroke-width="2.2" stroke-opacity="0.46"
+                stroke-dasharray="4 8" class="dv-home-bg-spin-reverse" />
+              <g class="dv-home-bg-float">
+                <rect x="65" y="80" width="80" height="80" rx="20" stroke="#00b1af" stroke-width="2.4"
+                  stroke-opacity="0.48" transform="rotate(15 105 120)" />
+                <circle cx="105" cy="120" r="7" fill="#00b1af" fill-opacity="0.80" class="dv-home-bg-pulse" />
+              </g>
+              <path class="dv-home-bg-stroke" d="M18 198 Q 112 162 214 58" stroke="#00b1af" stroke-width="2.2"
+                stroke-opacity="0.54" />
+              <circle cx="214" cy="58" r="5" fill="#008b89" fill-opacity="0.80" class="dv-home-bg-pulse" />
+            </svg>
+          </div>
         </div>
 
         <!-- Right Column: Interactive Accordion -->
@@ -1891,11 +2199,37 @@
       class="dv-home-connect-bg pointer-events-none absolute inset-0 block w-full h-full object-cover object-center"
       loading="lazy" aria-hidden="true">
 
-    <!-- Atmospheric Dark + Teal Gradient Overlay -->
+    <!-- Atmospheric Dark + Teal Gradient Overlay & Global-Reach Animated Vectors -->
     <span class="dv-home-connect-scrim pointer-events-none absolute inset-0" aria-hidden="true"></span>
-    <span
-      class="pointer-events-none absolute -right-24 -bottom-24 w-[480px] h-[480px] rounded-full bg-dv-iris/25 blur-3xl"
-      aria-hidden="true"></span>
+    <div class="pointer-events-none absolute inset-0 z-[1] overflow-hidden select-none" aria-hidden="true">
+      <div class="dv-home-bg-dark-grid absolute inset-0 opacity-95"></div>
+      <div class="dv-home-bg-orb absolute -right-24 -bottom-24 w-[480px] h-[480px] rounded-full opacity-80"></div>
+
+      <!-- Global Reach Orbital Rings & Sweeping Trajectory Arc -->
+      <svg data-dv-parallax="-18"
+        class="dv-home-parallax-layer hidden md:block absolute -top-24 right-[14%] w-[480px] h-[480px] opacity-65"
+        viewBox="0 0 480 480" fill="none">
+        <circle cx="240" cy="240" r="196" stroke="#3de0dd" stroke-width="2.4" stroke-opacity="0.55"
+          stroke-dasharray="9 13" class="dv-home-bg-spin" />
+        <circle cx="240" cy="240" r="142" stroke="#00b1af" stroke-width="2.2" stroke-opacity="0.50"
+          stroke-dasharray="4 10" class="dv-home-bg-spin-reverse" />
+        <path class="dv-home-bg-stroke" d="M32 308 Q 225 140 436 184" stroke="#3de0dd" stroke-width="2.4"
+          stroke-opacity="0.60" />
+        <circle cx="118" cy="236" r="5.5" fill="#3de0dd" fill-opacity="0.90" class="dv-home-bg-pulse" />
+        <circle cx="348" cy="176" r="6" fill="#3de0dd" fill-opacity="0.88" class="dv-home-bg-pulse" />
+      </svg>
+
+      <!-- Bottom-Left Floating Glass Wireframe Accent -->
+      <svg data-dv-parallax="14"
+        class="dv-home-parallax-layer hidden lg:block absolute -bottom-14 -left-14 w-[300px] h-[300px] opacity-60"
+        viewBox="0 0 300 300" fill="none">
+        <g class="dv-home-bg-float-slow">
+          <rect x="68" y="72" width="108" height="108" rx="24" stroke="#3de0dd" stroke-width="2.4" stroke-opacity="0.55"
+            transform="rotate(-12 122 126)" />
+          <circle cx="198" cy="196" r="34" stroke="#00b1af" stroke-width="2.2" stroke-opacity="0.50" />
+        </g>
+      </svg>
+    </div>
 
     <!-- Centered Content Grid -->
     <div class="relative z-[2] mx-auto w-full max-w-[1400px] px-4 py-20 sm:px-6 md:px-8 lg:px-10">
@@ -2764,6 +3098,53 @@
 
       window.addEventListener("scroll", onScroll, { passive: true });
       window.addEventListener("resize", onScroll, { passive: true });
+    })();
+
+    /* =========================================================================
+       SECTION 10: MODULAR BACKGROUND SCROLL PARALLAX
+       Lightweight, rAF-throttled scroll depth for [data-dv-parallax] layers
+       ========================================================================= */
+    (function () {
+      "use strict";
+
+      function initBackgroundParallax(selector) {
+        var layers = document.querySelectorAll(selector);
+        if (!layers.length) return;
+
+        var motionQuery = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+        if (motionQuery && motionQuery.matches) return;
+
+        var ticking = false;
+
+        function update() {
+          ticking = false;
+          var vh = window.innerHeight || 900;
+
+          for (var i = 0; i < layers.length; i++) {
+            var el = layers[i];
+            var rect = el.getBoundingClientRect();
+            if (rect.bottom < -vh * 0.4 || rect.top > vh * 1.4) continue;
+
+            var strength = parseFloat(el.getAttribute("data-dv-parallax")) || 16;
+            var centerOffset = (rect.top + rect.height * 0.5 - vh * 0.5) / vh;
+            var shiftY = Math.max(Math.min(centerOffset * strength, strength), -strength);
+            el.style.transform = "translate3d(0, " + shiftY.toFixed(1) + "px, 0)";
+          }
+        }
+
+        function requestTick() {
+          if (!ticking) {
+            ticking = true;
+            window.requestAnimationFrame(update);
+          }
+        }
+
+        window.addEventListener("scroll", requestTick, { passive: true });
+        window.addEventListener("resize", requestTick, { passive: true });
+        update();
+      }
+
+      initBackgroundParallax("[data-dv-parallax]");
     })();
   </script>
 </body>
